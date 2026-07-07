@@ -1,0 +1,39 @@
+# OS
+Thumbs.db
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Node
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Logs
+*.log
+
+# env
+.env
+
+# build
+/bin/
+/obj/
+
+# misc
+*.tmp
+*.swp
+
+# ABAP/SAP artifacts
+*.asddls
+*.asbdef
+*.srvd.srvdsrv
